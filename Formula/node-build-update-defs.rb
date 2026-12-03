@@ -16,7 +16,7 @@ class NodeBuildUpdateDefs < Formula
     <<~MSG
       For `node-build`/`nodenv install` to pick up definitions written by this plugin,
       ensure directory exists in NODE_BUILD_DEFINITIONS:
-          export NODE_BUILD_DEFINITIONS="#{share/"node-build"}"
+          export NODE_BUILD_DEFINITIONS="#{share}/node-build"
     MSG
   end
 
