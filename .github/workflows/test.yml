@@ -26,6 +26,7 @@ jobs:
         with: { persist-credentials: false }
 
       - run: brew tap nodenv/nodenv .
+      - run: brew trust --tap nodenv/nodenv
       - name: brew audit
         run: |
           for formula in Formula/*; do
