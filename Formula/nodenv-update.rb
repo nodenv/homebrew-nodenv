@@ -1,8 +1,8 @@
 class NodenvUpdate < Formula
   desc "Update nodenv and installed plugins"
   homepage "https://github.com/nodenv/nodenv-update"
-  url "https://github.com/nodenv/nodenv-update/archive/refs/tags/v1.0.0.tar.gz"
-  sha256 "336b3d51a0e414992f4dcf46a4fa23ebd3e6640543704288ed73121256f66174"
+  url "https://github.com/nodenv/nodenv-update/archive/refs/tags/v2.0.0.tar.gz"
+  sha256 "ffc6d5691e17961b18d7ade216f60ae70b11ae3835d68a64bb87f55336962f0d"
   head "https://github.com/nodenv/nodenv-update.git", branch: "main"
 
   depends_on "nodenv"
