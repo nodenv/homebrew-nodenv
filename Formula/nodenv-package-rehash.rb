@@ -1,8 +1,8 @@
 class NodenvPackageRehash < Formula
   desc "Automatically runs `nodenv rehash`"
   homepage "https://github.com/nodenv/nodenv-package-rehash"
-  url "https://github.com/nodenv/nodenv-package-rehash/archive/refs/tags/v1.4.0.tar.gz"
-  sha256 "1193ffd42532ac65b237bf7938b1885a6622c75bd7502c519916d85d06742bf7"
+  url "https://github.com/nodenv/nodenv-package-rehash/archive/refs/tags/v1.4.1.tar.gz"
+  sha256 "3829eb18c396d33c4a59ee88c0aa26516a8074dc3ec0f183e11ff51a105042fa"
   head "https://github.com/nodenv/nodenv-package-rehash.git", branch: "main"
 
   depends_on "nodenv"
