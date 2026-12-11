@@ -5,6 +5,8 @@ class NodenvPackageRehash < Formula
   sha256 "3829eb18c396d33c4a59ee88c0aa26516a8074dc3ec0f183e11ff51a105042fa"
   head "https://github.com/nodenv/nodenv-package-rehash.git", branch: "main"
 
+  deprecate! date: "2026-12-10", because: :repo_archived
+
   depends_on "nodenv"
 
   def install
