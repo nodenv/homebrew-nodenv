@@ -1,8 +1,8 @@
 class NodeBuildPrerelease < Formula
   desc "Provides node-build definitions for Node.js prereleases"
   homepage "https://github.com/nodenv/node-build-prerelease"
-  url "https://github.com/nodenv/node-build-prerelease/archive/refs/tags/v2.0.394.tar.gz"
-  sha256 "342c22c9025cd5905799eff47c403b5e71b8b1430ea66272b902db6612dbf74b"
+  url "https://github.com/nodenv/node-build-prerelease/archive/refs/tags/v2.0.395.tar.gz"
+  sha256 "1957b0b9a81a7c74fcc3746a721283f075b4e0b512301e9431fb9bc132fc9574"
   head "https://github.com/nodenv/node-build-prerelease.git", branch: "main"
 
   depends_on "node-build"
