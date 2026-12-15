@@ -1,8 +1,8 @@
 class NodeBuildUpdateDefs < Formula
   desc "Generate node-build definitions from nodejs.org"
   homepage "https://github.com/nodenv/node-build-update-defs"
-  url "https://github.com/nodenv/node-build-update-defs/archive/refs/tags/v3.0.0.tar.gz"
-  sha256 "7632b82263cea8a072cb997d4f09e92dbdde86d001f6bc0b00f6359ed2a33c3b"
+  url "https://github.com/nodenv/node-build-update-defs/archive/refs/tags/v4.0.0.tar.gz"
+  sha256 "c4fe2b9a015443ca63ef19bcf78f8d2c01385ec184ddb58308a78e09583fda7e"
   head "https://github.com/nodenv/node-build-update-defs.git", branch: "main"
 
   depends_on "node-build"
